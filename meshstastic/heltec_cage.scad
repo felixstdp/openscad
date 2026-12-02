@@ -33,7 +33,7 @@ translate([7,7.6+8*2.54,-1])pin20mil(18,1.2,5);
 translate([7,40.6,-1])
 hull(){
 cylinder(d=8,h=13);
-translate([5,0,0])cylinder(d=8,h=13);
+translate([15,0,0])cylinder(d=8,h=13);
 }
 
 // tornillos
@@ -56,7 +56,7 @@ translate([0,6,0])cylinder(d=4,h=6);
 }
 
 // antena
-translate([25,28.6,1.5])cube([10,16,10]);
+translate([30,28.6,1.5])cube([20,16,10]);
 translate([31.6,33.6,1.5])cube([25,8,10]);
 translate([50,37.6,5.5])rotate([0,90,0])
 cylinder(d=6.5,h=10);
