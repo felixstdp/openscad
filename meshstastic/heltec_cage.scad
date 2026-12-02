@@ -19,13 +19,15 @@ cylinder(d=12,h=10,$fn=60);
 }
 
 // modulo Heltec V3
-
 translate([4,6,1.5])
 minkowski(){
 translate([2,2,0])cube([46.6,19.6,12]);
 cylinder(d=4,h=0.0000001,$fn=4);
 }
 translate([4,9,-1])cube([50.6,17.6,12]);
+
+translate([7,7.6,-1])pin20mil(18,1.2,5);
+translate([7,7.6+8*2.54,-1])pin20mil(18,1.2,5);
 
 // llavero
 translate([7,40.6,-1])
@@ -59,3 +61,10 @@ translate([31.6,33.6,1.5])cube([25,8,10]);
 translate([50,37.6,5])rotate([0,90,0])
 cylinder(d=6.5,h=10);
 }
+
+
+
+module pin20mil(n,d_paso,h_paso)
+ for (i=[1:n]){
+     translate([(i-1)*2.54,0,0])cylinder(d=d_paso,h=h_paso,$fn=12);
+} 
