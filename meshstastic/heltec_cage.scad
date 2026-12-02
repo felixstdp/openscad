@@ -20,12 +20,12 @@ cylinder(d=12,h=10,$fn=60);
 
 // modulo Heltec V3
 
-translate([3,6,1.5])
+translate([4,6,1.5])
 minkowski(){
 translate([2,2,0])cube([46.6,19.6,12]);
 cylinder(d=4,h=0.0000001,$fn=4);
 }
-translate([3,9,-1])cube([50.6,17.6,12]);
+translate([4,9,-1])cube([50.6,17.6,12]);
 
 // llavero
 translate([7,40.6,-1])
@@ -35,18 +35,18 @@ translate([5,0,0])cylinder(d=8,h=12);
 }
 
 // tornillos
-translate([3,3,-1])cylinder(d=2.7,h=12);
-translate([55.6,3,-1])cylinder(d=2.7,h=12);
-translate([55.6,44.6,-1])cylinder(d=2.7,h=12);
-translate([21,44.6,-1])cylinder(d=2.7,h=12);
+translate([3,3,-1])cylinder(d=2.8,h=12);
+translate([55.6,3,-1])cylinder(d=2.8,h=12);
+translate([55.6,44.6,-1])cylinder(d=2.8,h=12);
+translate([21,44.6,-1])cylinder(d=2.8,h=12);
 
 // usb
 translate([-1,15,6])rotate([0,90,0])
 hull(){
-cylinder(d=7,h=3);
-translate([0,6,0])cylinder(d=7,h=3);
+cylinder(d=7,h=4);
+translate([0,6,0])cylinder(d=7,h=4);
 }
-translate([-0.5,11.5,6])cube([2.5,13,5]);
+translate([-0.5,11.5,6])cube([3.5,13,5]);
 translate([-1,15,6])rotate([0,90,0])
 hull(){
 cylinder(d=4,h=6);
