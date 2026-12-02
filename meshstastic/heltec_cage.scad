@@ -17,9 +17,12 @@ translate([6,41.6,0])
 cylinder(d=12,h=10,$fn=60);
 }
 
-// 
-translate([3,6,1.5])cube([50.6,23.6,12]);
-translate([3,9,-1])cube([50.6,17.6,12]);
+// modulo Heltec V3
+translate([3,6,1.5])
+minkowski(){
+translate([2,2,0])cube([46.6,19.6,12]);
+cylinder(d=4,h=0.0000001,$fn=4);
+}
 
 // llavero
 translate([7,40.6,-1])
