@@ -21,7 +21,7 @@ cylinder(d=12,h=10,$fn=60);
 // modulo Heltec V3
 translate([4,6,1.5])
 minkowski(){
-translate([2,2,0])cube([46.6,19.6,12]);
+translate([2,2,0])cube([47.6,19.6,12]);
 cylinder(d=4,h=0.0000001,$fn=4);
 }
 translate([4,9,-1])cube([50.6,17.6,12]);
