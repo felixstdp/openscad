@@ -63,8 +63,3 @@ cylinder(d=6.5,h=10);
 translate([53,38,5.4])rotate([0,90,0])
 cylinder(d=9.2,h=3,$fn=6);
 }
-
-module pin20mil(n,d_paso,h_paso)
- for (i=[1:n]){
-     translate([(i-1)*2.54,0,0])cylinder(d=d_paso,h=h_paso,$fn=12);
-} 
