@@ -1,6 +1,3 @@
-//translate([-61.7,-96,0])
-//%import("C:/Users/Usuario/Desktop/HeltecV3-Case_Frame.stl", convexity=10);
-
 $fn=60;
 
 //mirror([0,1,0])
@@ -19,15 +16,17 @@ cylinder(d=12,h=11,$fn=60);
 }
 
 // modulo Heltec V3
+// modifica la variable de tolerancia e
+// en milímetros si el módulo no encaja
+
+e=0;
+
 translate([4,4,1.5])
 minkowski(){
 translate([2,2,0])cube([48,22,12]);
-cylinder(d=4,h=0.0000001,$fn=4);
+cylinder(d=4+e,h=0.0000001,$fn=4);
 }
 translate([4,8,-1])cube([48,18,12]);
-
-//translate([7.2,5.6,-1])pin20mil(18,1.2,5);
-//translate([7.2,5.6+9*2.54,-1])pin20mil(18,1.2,5);
 
 // llavero
 translate([7,41,-1])
