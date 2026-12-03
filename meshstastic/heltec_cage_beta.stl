@@ -1,0 +1,65 @@
+$fn=60;
+
+//mirror([0,1,0])
+difference(){
+union(){
+difference(){
+translate([3,3,0])
+minkowski(){
+cube([53,42,12]);
+cylinder(d=6,h=0.000001,$fn=40);
+}
+translate([-1,42,-1])cube([7,7,13]);
+}
+translate([6,42,0])
+cylinder(d=12,h=12,$fn=60);
+}
+
+// modulo Heltec V3
+// modifica la variable de tolerancia e
+// en milímetros si el módulo no encaja
+
+e=0;
+
+translate([4,4,2.5])
+minkowski(){
+translate([2,2,0])cube([48,22,14]);
+cylinder(d=4+e,h=0.0000001,$fn=4);
+}
+translate([4,8,-1])cube([48,18,14]);
+
+// llavero
+translate([7,41,-1])
+hull(){
+cylinder(d=8,h=14);
+translate([15,0,0])cylinder(d=8,h=13);
+}
+
+// usb
+translate([-1,14,7])
+{
+rotate([0,90,0])
+hull(){
+cylinder(d=8,h=4);
+translate([0,6,0])cylinder(d=8,h=4);
+}
+rotate([0,90,0])
+hull(){
+cylinder(d=4,h=6);
+translate([0,6,0])cylinder(d=4,h=6);
+}
+}
+
+// antena
+translate([32,35,2.5])
+minkowski(){
+cube([11,8,12]);
+cylinder(d=4,h=0.00001);
+}
+translate([32,35,2.5])cube([24,8,12]);
+translate([52,25,2.5])cube([2,10,12]);
+translate([50,39,6])rotate([0,90,0])
+cylinder(d=6.5,h=10);
+translate([53,39,6])rotate([0,90,0])
+cylinder(d=9.2,h=3,$fn=6);
+}
