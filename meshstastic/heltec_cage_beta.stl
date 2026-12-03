@@ -1,6 +1,5 @@
 $fn=60;
 
-//mirror([0,1,0])
 difference(){
 union(){
 difference(){
