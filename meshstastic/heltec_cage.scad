@@ -60,6 +60,8 @@ translate([32,34,1.5])cube([24,8,10]);
 translate([52,25,1.5])cube([2,10,10]);
 translate([50,38,5.5])rotate([0,90,0])
 cylinder(d=6.5,h=10);
+translate([53,38,5.4])rotate([0,90,0])
+cylinder(d=9.2,h=3,$fn=6);
 }
 
 module pin20mil(n,d_paso,h_paso)
