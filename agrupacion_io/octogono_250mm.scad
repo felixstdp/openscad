@@ -1,11 +1,11 @@
 rotate([0,0,22.5])
 {
 difference(){
-cylinder(d=170,h=2,$fn=8);
-translate([0,0,-1])cylinder(d=130,h=4,$fn=8);
+cylinder(d=250,h=2,$fn=8);
+translate([0,0,-1])cylinder(d=210,h=4,$fn=8);
 }
 difference(){
-cylinder(d=164,h=20,$fn=8);
-translate([0,0,-1])cylinder(d=160,h=22,$fn=8);
+cylinder(d=244,h=20,$fn=8);
+translate([0,0,-1])cylinder(d=240,h=22,$fn=8);
 }
 }
